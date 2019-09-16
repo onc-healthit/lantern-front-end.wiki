@@ -9,6 +9,9 @@
    *  This installs all of the node modules needed based on the package.json
 *  Now you can run `ng serve`, and the default project should appear at `http://localhost:4200/`
 
+## MITRE Specific Issues
+If you're having issues with set up, especially with e2e testing, go [here](https://gitlab.mitre.org/lantern/nms-backend/wikis/Angular-Set-Up-and-Running).
+
 ## DEFAULT ANGULAR README BELOW
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.4.
