@@ -28,6 +28,8 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
 
+If you want to test the production build while we don't yet have a real back-end server, you can install [lite-server](https://github.com/johnpapa/lite-server) globally and run `lite-server --baseDir="dist/lantern-app"` after running the above command.
+
 ## Running unit tests
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
