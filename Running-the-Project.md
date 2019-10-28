@@ -32,7 +32,7 @@ If you want to test the production build while we don't yet have a real back-end
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io). To check code coverage, you can run `ng test --codeCoverage=true`
 
 ## Running end-to-end tests
 
