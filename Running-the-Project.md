@@ -36,7 +36,7 @@ Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.
 
 ## Running end-to-end tests
 
-Run `npm run e2e` or `ng e2e --wedriver-update false` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+Run `npm run e2e` or `ng e2e --webdriver-update false` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 
 ## Further help
 
