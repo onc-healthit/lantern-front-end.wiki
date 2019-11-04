@@ -2,10 +2,10 @@
 
 ## Directions for Running
 *  Running the front-end by itself requires using the angular-cli
-   *  This requires having Node 8.9+ and NPM 5.5.1+, so you'll have to install those first if you don't have them already
-   *  You can install it with the command `npm install -g @angular/cli` which will install it globally on your computer
+   *  This requires having Node 8.9+ and Yarn 1.10.1+, so you'll have to install those first if you don't have them already
+   *  You can install it with the command `yarn install -g @angular/cli` which will install it globally on your computer
    *  For more information, [view the Angular CLI Readme](https://github.com/angular/angular-cli/blob/master/packages/angular/cli/README.md)
-*  From the root of the project, where this file is located, run `npm install`
+*  From the root of the project, where this file is located, run `yarn install`
    *  This installs all of the node modules needed based on the package.json
 *  Now you can run `ng serve`, and the default project should appear at `http://localhost:4200/`
 
@@ -36,7 +36,7 @@ Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.
 
 ## Running end-to-end tests
 
-Run `npm run e2e` or `ng e2e --webdriver-update false` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+Run `yarn run e2e` or `ng e2e --webdriver-update false` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 
 ## Further help
 
